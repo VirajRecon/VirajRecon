@@ -96,13 +96,11 @@ Security assessment and enumeration automation scripts.
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <a href="https://github.com/cicirello/user-statistician">
-    <img src="./images/userstats.svg" width="100%" alt="VirajRecon GitHub Statistics" />
-  </a>
-</p>
-
-<p align="center">
-  <i>Statistics automatically refreshed daily using GitHub Actions.</i>
+  <img
+    src="https://raw.githubusercontent.com/VirajRecon/VirajRecon/main/images/userstats.svg"
+    width="100%"
+    alt="VirajRecon GitHub Statistics"
+  />
 </p>
 
 ---
