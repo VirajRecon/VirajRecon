@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Viraj
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Cybersecurity+Professional;Application+Security+%26+VAPT;Thick+Client+Security+Researcher;Security+Tool+Developer;Automation+%26+Reconnaissance" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Cybersecurity+Professional;Application+Security+%7C+VAPT;Thick+Client+Security+Researcher;Security+Tool+Developer;Automation+%26+Reconnaissance" />
 </p>
 
 <p align="center">
@@ -20,11 +20,11 @@ I build lightweight security tools, automation workflows, and intentionally vuln
 
 ### 🔴 VACA – Vulnerable Application Challenge Arena
 
-An intentionally vulnerable Windows thick-client application designed for hands-on security testing and learning.
+An intentionally vulnerable Windows thick-client application designed for hands-on security testing.
 
 - 52+ security test cases.
-- Application security and API testing.
-- Business logic and binary analysis.
+- Application security, APIs and business logic.
+- Binary analysis and thick-client testing.
 - Portable Windows executable – no installation required.
 
 <p>
@@ -90,33 +90,19 @@ Security assessment and enumeration automation scripts.
 
 - OSCP+ – Offensive Security Certified Professional Plus
 - OSWA – OffSec Web Assessor
-- PNPTv2
-- eWPTXv2
-- CRTPv2
 
 ---
 
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img width="49%" src="https://github-stats-extended.vercel.app/api?username=VirajRecon&show_icons=true&theme=tokyonight&hide_border=true&hide=stars&cache_seconds=21600" />
-  <img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=VirajRecon&layout=compact&theme=tokyonight&hide_border=true" />
+  <a href="https://github.com/cicirello/user-statistician">
+    <img src="./images/userstats.svg" width="100%" alt="VirajRecon GitHub Statistics" />
+  </a>
 </p>
 
 <p align="center">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=VirajRecon&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=VirajRecon&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
-    width="100%"
-    alt="VirajRecon GitHub Activity Graph"
-  />
+  <i>Statistics automatically refreshed daily using GitHub Actions.</i>
 </p>
 
 ---
