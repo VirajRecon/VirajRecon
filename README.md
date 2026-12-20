@@ -98,13 +98,9 @@ Security assessment and enumeration automation scripts.
 <p align="center">
   <img
     src="https://raw.githubusercontent.com/VirajRecon/VirajRecon/main/images/userstats.svg"
-    width="75%"
-    alt="VirajRecon GitHub Statistics"
+    width="55%"
+    alt="GitHub Statistics"
   />
-</p>
-
-<p align="center">
-  <sub>⚡ Automatically updated daily using GitHub Actions</sub>
 </p>
 
 ---
