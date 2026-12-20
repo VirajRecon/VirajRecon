@@ -97,8 +97,8 @@ Security assessment and enumeration automation scripts.
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=VirajRecon&bg_color=0d1117&color=00d9ff&line=8b5cf6&point=ffffff&area=true&hide_border=true"
-    width="90%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=VirajRecon&bg_color=0d1117&color=70a5fd&line=00d9ff&point=bf91f3&area=true&hide_border=true"
+    width="75%"
     alt="GitHub Contribution Activity"
   />
 </p>
