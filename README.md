@@ -34,10 +34,16 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VirajRecon&show_icons=true&theme=tokyonight)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=VirajRecon&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=VirajRecon&show_icons=true&theme=tokyonight&hide_border=true&cache_seconds=21600" height="180" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=VirajRecon&layout=compact&theme=tokyonight&hide_border=true" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VirajRecon&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
