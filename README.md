@@ -90,7 +90,10 @@ Security assessment and enumeration automation scripts.
 
 - OSCP+ – Offensive Security Certified Professional Plus
 - OSWA – OffSec Web Assessor
-
+- PNPTv2
+- eWPTXv2
+- CRTP
+- CCSKv5
 ---
 
 ## 📊 GitHub Statistics
